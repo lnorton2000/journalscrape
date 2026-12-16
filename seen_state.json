@@ -1,6 +1,7 @@
 {
   "CSIS": [
     "https://www.csis.org/analysis/1926-slavery-conventions-centennial-context",
+    "https://www.csis.org/analysis/2026-was-year-was",
     "https://www.csis.org/analysis/2027-congress-and-dangerous-data-breach-pileup",
     "https://www.csis.org/analysis/25-years-after-anthrax-attacks-reauthorize-and-modernize-pahpa-better-protect-americans",
     "https://www.csis.org/analysis/25-years-anthrax-attacks-where-are-we-now",
@@ -19,6 +20,8 @@
     "https://www.csis.org/analysis/archipelago-and-umbrella-harmonizing-french-and-nato-nuclear-deterrence",
     "https://www.csis.org/analysis/are-sbir-mills-truly-problem",
     "https://www.csis.org/analysis/are-united-states-and-its-allies-learning-quickly-enough-war-ukraine",
+    "https://www.csis.org/analysis/arsenal-democracy-how-critical-skilled-workers-can-bolster-americas-defense",
+    "https://www.csis.org/analysis/arsenal-democracy-how-critical-skilled-workers-can-bolster-americas-defense-industrial",
     "https://www.csis.org/analysis/art-swarming",
     "https://www.csis.org/analysis/asean-outcomes-and-trumps-manila-visit",
     "https://www.csis.org/analysis/assessing-impact-china-russia-economic-coordination-latin-america-and-caribbean",
@@ -103,6 +106,7 @@
     "https://www.csis.org/analysis/gulfs-fuel-foothold-africa",
     "https://www.csis.org/analysis/he-said-xi-said",
     "https://www.csis.org/analysis/hormuz-needs-community-not-condominium",
+    "https://www.csis.org/analysis/household-food-security-united-states-late-2026",
     "https://www.csis.org/analysis/houthis-enter-iran-war-and-everything-gets-worse",
     "https://www.csis.org/analysis/how-central-banks-can-win-digital-currency-race",
     "https://www.csis.org/analysis/how-commercial-industry-can-form-bedrock-space-superiority",
@@ -134,6 +138,7 @@
     "https://www.csis.org/analysis/litigation-review",
     "https://www.csis.org/analysis/loopholes-are-exporters-not-just-taxpayers",
     "https://www.csis.org/analysis/mapping-iranian-cyberattacks-us-water-systems",
+    "https://www.csis.org/analysis/mapping-north-korean-forced-labor-global-supply-chains",
     "https://www.csis.org/analysis/melting-arctic-lifeline-russias-shadow-fleet",
     "https://www.csis.org/analysis/meters-machine-learning-building-ai-ready-utilities-india",
     "https://www.csis.org/analysis/middle-east-hinge-moment",
@@ -617,6 +622,7 @@
     "https://www.foreignaffairs.com/united-states/new-forever-wars",
     "https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl",
     "https://www.foreignaffairs.com/united-states/new-rights-grand-strategy-after-trump",
+    "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai",
     "https://www.foreignaffairs.com/united-states/only-gulf-can-end-iran-war",
     "https://www.foreignaffairs.com/united-states/other-war-terror",
     "https://www.foreignaffairs.com/united-states/paradox-american-credibility",
@@ -782,7 +788,8 @@
     "https://www.tandfonline.com/doi/full/10.1080/02684527.2026.2773619?af=R",
     "https://www.tandfonline.com/doi/full/10.1080/02684527.2026.2773897?af=R",
     "https://www.tandfonline.com/doi/full/10.1080/02684527.2026.2774677?af=R",
-    "https://www.tandfonline.com/doi/full/10.1080/02684527.2026.2774965?af=R"
+    "https://www.tandfonline.com/doi/full/10.1080/02684527.2026.2774965?af=R",
+    "https://www.tandfonline.com/doi/full/10.1080/02684527.2026.2776141?af=R"
   ],
   "International Journal of Intelligence and CounterIntelligence": [
     "https://amstat.tandfonline.com/doi/full/10.1080/08850607.2024.2442397?af=R",
@@ -1110,6 +1117,7 @@
     "https://www.irregularwarfare.org/offensive-cyber-operations-as-an-irregular-warfare-tool-opportunities-for-sof/",
     "https://www.irregularwarfare.org/ordinary-crime-hybrid-threat-or-irregular-warfare/",
     "https://www.irregularwarfare.org/pakistans-nuclear-arsenal-is-becoming-more-vulnerable/",
+    "https://www.irregularwarfare.org/philanthropy-on-the-front-lines-the-private-side-of-irregular-warfare/",
     "https://www.irregularwarfare.org/protocol-insurgency-winning-the-war-of-conditions-in-the-digital-age/",
     "https://www.irregularwarfare.org/q-a-with-charlie-winter-and-stephanie-rotolo-extrac/",
     "https://www.irregularwarfare.org/q-a-with-lee-robinson-coo-of-general-matter/",
@@ -1812,7 +1820,8 @@
     "https://www.tandfonline.com/doi/full/10.1080/09592318.2026.2773492?af=R",
     "https://www.tandfonline.com/doi/full/10.1080/09592318.2026.2773493?af=R",
     "https://www.tandfonline.com/doi/full/10.1080/09592318.2026.2773501?af=R",
-    "https://www.tandfonline.com/doi/full/10.1080/09592318.2026.2775437?af=R"
+    "https://www.tandfonline.com/doi/full/10.1080/09592318.2026.2775437?af=R",
+    "https://www.tandfonline.com/doi/full/10.1080/09592318.2026.2778545?af=R"
   ],
   "Small Wars Journal": [
     "https://smallwarsjournal.com/2026/07/03/7-3-26-national-security-and-korean-news-and-commentary/",
@@ -2471,10 +2480,16 @@
     "https://smallwarsjournal.com/2026/12/14/sof-weekly-brief-dec-14-2026/",
     "https://smallwarsjournal.com/2026/12/14/taipei-one-country-two-systems-who-gets-to-decide/",
     "https://smallwarsjournal.com/2026/12/14/third-generation-gangs-strategic-note-no-62-terceiro-comando-puro-tcp-expansion-beyond-rio-de-janeiro/",
+    "https://smallwarsjournal.com/2026/12/15/12-15-26-national-security-and-korean-news-and-commentary/",
     "https://smallwarsjournal.com/2026/12/15/banding-together-the-enduring-issue-of-gulf-collective-security/",
     "https://smallwarsjournal.com/2026/12/15/book-review-edwards-strategy-war-peace/",
+    "https://smallwarsjournal.com/2026/12/15/merz-to-lavrov-how-many-more-soldiers-do-you-plan-to-sacrifice-in-this-war-video-dw-news/",
     "https://smallwarsjournal.com/2026/12/15/the-armys-operational-planning-gap/",
-    "https://smallwarsjournal.com/2026/12/15/uncharted-territory-the-changing-nature-of-war/"
+    "https://smallwarsjournal.com/2026/12/15/uncharted-territory-the-changing-nature-of-war/",
+    "https://smallwarsjournal.com/2026/12/16/america-needs-to-stop-blaming-itself-for-the-1979-iranian-revolution/",
+    "https://smallwarsjournal.com/2026/12/16/have-blue-sky-a-love-letter-to-the-f-117-and-its-community/",
+    "https://smallwarsjournal.com/2026/12/16/inside-the-blf-effort-to-bring-women-into-the-baloch-insurgency/",
+    "https://smallwarsjournal.com/2026/12/16/osint-counterinsurgency-commercial-imagery/"
   ],
   "Studies in Intelligence": [
     "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-vol-69-no-3-extracts-september-2025/applying-epistemology-to-analysis-making-the-case-for-abductive-reasoning/",
@@ -2910,6 +2925,7 @@
     "https://warontherocks.com/cogs-of-war/the-tyranny-of-shipyard-cost-plus-contracting/",
     "https://warontherocks.com/cogs-of-war/the-u-s-navys-subsea-rare-earth-vulnerability/",
     "https://warontherocks.com/cogs-of-war/the-unhedgeable-bet-what-the-future-combat-systems-can-teach-us-about-acquisition/",
+    "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines/",
     "https://warontherocks.com/cogs-of-war/this-is-not-your-fathers-nuclear-flight-test-vehicle/",
     "https://warontherocks.com/cogs-of-war/to-implement-acquisition-reform-empower-military-mavericks/",
     "https://warontherocks.com/cogs-of-war/to-implement-acquisition-transformation-empower-military-mavericks/",
@@ -2966,6 +2982,7 @@
     "https://warontherocks.com/how-purges-are-affecting-chinese-military-readiness-and-taiwan-contingencies/",
     "https://warontherocks.com/how-revolutions-break-their-believers/",
     "https://warontherocks.com/how-sudan-became-a-laboratory-for-drone-warfare-thanks-to-abu-dhabi/",
+    "https://warontherocks.com/how-sudans-conflict-explains-the-world/",
     "https://warontherocks.com/how-taiwan-activates-beijings-chosen-fear/",
     "https://warontherocks.com/how-the-war-with-iran-is-shaping-key-u-s-relations-beyond-the-middle-east/",
     "https://warontherocks.com/how-to-defend-against-ai-designed-viruses/",
@@ -3021,6 +3038,7 @@
     "https://warontherocks.com/rated-ready-is-not-ready-what-americas-korea-exercises-actually-measure/",
     "https://warontherocks.com/reading-pyongyang-through-the-cracks-of-the-international-system/",
     "https://warontherocks.com/reading-the-kremlins-mind-ukrainian-writers-attempt-to-understand-putin/",
+    "https://warontherocks.com/realists-at-odds-the-greatest-family-feud-in-international-affairs/",
     "https://warontherocks.com/rebuilding-american-manufacturing-a-keystone-for-economic-statecraft/",
     "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/",
     "https://warontherocks.com/rethinking-strategic-stability-with-china-from-coercion-to-constructivism/",
@@ -3041,6 +3059,7 @@
     "https://warontherocks.com/stained-glass-and-sacred-spaces-symbolism-abounds-in-ukrainian-media/",
     "https://warontherocks.com/stop-using-ai-start-commanding-it/",
     "https://warontherocks.com/strategic-stability-and-the-rebuilding-of-xis-military/",
+    "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain/",
     "https://warontherocks.com/strike-counterstrike-repeat/",
     "https://warontherocks.com/taiwans-political-and-security-future/",
     "https://warontherocks.com/talks-attacks-and-a-heist/",
